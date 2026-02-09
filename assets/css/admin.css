@@ -1,0 +1,39 @@
+.wpi-progress-bar-wrap {
+    background: #e0e0e0;
+    border-radius: 4px;
+    overflow: hidden;
+    height: 30px;
+    margin: 15px 0;
+    max-width: 600px;
+}
+
+.wpi-progress-bar {
+    background: #2271b1;
+    height: 100%;
+    transition: width 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 40px;
+}
+
+.wpi-progress-text {
+    color: #fff;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.wpi-stats {
+    margin: 10px 0;
+    font-size: 13px;
+}
+
+.wpi-stats span {
+    margin-right: 5px;
+}
+
+#wpi-start-import,
+#wpi-pause-import,
+#wpi-resume-import {
+    margin-right: 5px;
+}

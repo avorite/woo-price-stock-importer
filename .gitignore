@@ -1,0 +1,29 @@
+# WordPress
+.htaccess
+wp-config.php
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+wp-content/uploads/woocommerce-price-import.log
+
+# Temporary files
+*.tmp
+*.bak
+*.zip
+
+# Node modules (if any)
+node_modules/
+
+# Vendor (if using Composer)
+vendor/

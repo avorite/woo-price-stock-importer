@@ -1,0 +1,163 @@
+# Russian translations for WooCommerce Price & Stock Importer
+# Copyright (C) 2026 Maxim Shiyan
+# This file is distributed under the same license as the WooCommerce Price & Stock Importer package.
+msgid ""
+msgstr ""
+"Project-Id-Version: WooCommerce Price & Stock Importer 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-02-07 14:00+0000\n"
+"PO-Revision-Date: 2026-02-07 14:00+0000\n"
+"Last-Translator: Maxim Shiyan <admin@alfaparfum.test>\n"
+"Language-Team: Russian <ru@li.org>\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+
+# Errors
+msgid "No file path provided"
+msgstr "Путь к файлу не указан"
+
+msgid "Import already running"
+msgstr "Импорт уже запущен"
+
+msgid "Cannot read file"
+msgstr "Невозможно прочитать файл"
+
+msgid "XML parsing failed"
+msgstr "Ошибка разбора XML"
+
+# Admin menu and titles
+msgid "Price Importer"
+msgstr "Импорт цен"
+
+msgid "WooCommerce Price & Stock Importer"
+msgstr "Импорт цен и остатков WooCommerce"
+
+msgid "Log cleared."
+msgstr "Лог очищен."
+
+# Settings labels
+msgid "Path to price.xml"
+msgstr "Путь к price.xml"
+
+msgid "Full server path or URL to price.xml. Example:"
+msgstr "Полный путь к файлу на сервере или URL к price.xml. Пример:"
+
+msgid "Or upload file"
+msgstr "Или загрузить файл"
+
+msgid "Schedule"
+msgstr "Расписание"
+
+msgid "Manual"
+msgstr "Вручную"
+
+msgid "Daily (Action Scheduler)"
+msgstr "Ежедневно (Action Scheduler)"
+
+msgid "Action Scheduler is not available. Make sure WooCommerce is active."
+msgstr "Action Scheduler недоступен. Убедитесь, что WooCommerce активен."
+
+msgid "Run time (Kyiv)"
+msgstr "Время запуска (Киев)"
+
+msgid "Daily import time in Europe/Kyiv timezone."
+msgstr "Время ежедневного импорта в часовом поясе Европа/Киев."
+
+msgid "Dry run"
+msgstr "Тестовый режим"
+
+msgid "Do not save changes, only log"
+msgstr "Не сохранять изменения, только логировать"
+
+msgid "Test limit"
+msgstr "Тестовый лимит"
+
+msgid "Limit import to first N items (0 = no limit, process all). Use for safe testing."
+msgstr "Ограничить импорт первыми N товарами (0 = без ограничений, обработать все). Используйте для безопасного тестирования."
+
+msgid "Log level"
+msgstr "Уровень логирования"
+
+msgid "Info"
+msgstr "Информация"
+
+msgid "Debug"
+msgstr "Отладка"
+
+msgid "Save settings"
+msgstr "Сохранить настройки"
+
+# Import UI
+msgid "Manual Import"
+msgstr "Ручной импорт"
+
+msgid "Run import now"
+msgstr "Запустить импорт сейчас"
+
+msgid "Pause"
+msgstr "Пауза"
+
+msgid "Resume"
+msgstr "Продолжить"
+
+msgid "Import Progress"
+msgstr "Прогресс импорта"
+
+msgid "Processed"
+msgstr "Обработано"
+
+msgid "Updated"
+msgstr "Обновлено"
+
+msgid "Not found"
+msgstr "Не найдено"
+
+msgid "Errors"
+msgstr "Ошибок"
+
+# Statistics
+msgid "Import Statistics"
+msgstr "Статистика импорта"
+
+msgid "Last import"
+msgstr "Последний импорт"
+
+msgid "Total items in XML"
+msgstr "Всего товаров в XML"
+
+msgid "Skipped (not found)"
+msgstr "Пропущено (не найдено)"
+
+msgid "Duration"
+msgstr "Длительность"
+
+msgid "Mode"
+msgstr "Режим"
+
+msgid "Live"
+msgstr "Живой"
+
+msgid "Next scheduled run"
+msgstr "Следующий запуск по расписанию"
+
+msgid "Not scheduled"
+msgstr "Не запланировано"
+
+# Log
+msgid "Import Log"
+msgstr "Лог импорта"
+
+msgid "Log file"
+msgstr "Файл логов"
+
+msgid "Clear log"
+msgstr "Очистить лог"
+
+msgid "Log is empty"
+msgstr "Лог пуст"
+
+msgid "No log file yet. Run an import to generate logs."
+msgstr "Файл логов ещё не создан. Запустите импорт для генерации логов."
