@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: WooCommerce Price & Stock Importer
- * Plugin URI:  https://example.com/
+ * Plugin URI:  https://github.com/avorite/woo-price-stock-importer
  * Description: Импорт цен и остатков из price.xml по SKU для WooCommerce (поддержка вариаций, dry-run, логирование).
  * Version:     1.0.0
  * Author:      Maxim Shiyan

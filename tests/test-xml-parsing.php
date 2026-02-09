@@ -154,7 +154,8 @@ function find_in_children($node, $key) {
 echo "=== XML Parsing Test ===\n\n";
 
 // Load XML file
-$xml_file = '/mnt/c/OSPanel/home/alfaparfum.test/export alfaparf/price.xml';
+// Update this path to point to your test XML file
+$xml_file = '/path/to/your/test/price.xml';
 
 if (!file_exists($xml_file)) {
     die("Error: XML file not found at {$xml_file}\n");
@@ -176,8 +177,8 @@ if ($xml === false) {
     die("Error: XML parsing failed\n");
 }
 
-// Register namespace if needed
-$xml->registerXPathNamespace('ns', 'http://alfaparfum.com');
+// Register namespace if needed (update with your actual namespace)
+// $xml->registerXPathNamespace('ns', 'http://your-domain.com');
 
 // Extract items
 $items = extract_items_from_xml($xml);

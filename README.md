@@ -19,10 +19,10 @@ This plugin imports prices and stock quantities from an XML file (YML catalog fo
 2. Activate the plugin in WordPress admin.
 3. Go to WooCommerce -> Price Importer and specify the path to the XML file (or upload the file).
 
-Example path for Windows OpenServer:
-```
-c:\OSPanel\home\alfaparfum.test\export alfaparf\price.xml
-```
+Example paths:
+- Windows: `C:\path\to\price.xml` or `\\server\share\price.xml`
+- Linux/Mac: `/var/www/price.xml` or `/home/user/price.xml`
+- URL: `https://example.com/price.xml`
 
 Log file: `wp-content/uploads/woocommerce-price-import.log`
 
@@ -41,6 +41,10 @@ wp wpi import --file="path/to/price.xml" --dry
 ## License
 
 GPL-3.0
+
+## Repository
+
+**GitHub:** https://github.com/avorite/woo-price-stock-importer
 
 ## Author
 

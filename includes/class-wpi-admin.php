@@ -162,7 +162,7 @@ class WPI_Admin {
                     <tr>
                         <th scope="row"><label for="wpi_file_path"><?php esc_html_e( 'Path to price.xml', WPI_TEXT_DOMAIN ); ?></label></th>
                         <td><input name="wpi_file_path" type="text" id="wpi_file_path" value="<?php echo esc_attr( isset( $opts['file_path'] ) ? $opts['file_path'] : '' ); ?>" class="regular-text" />
-                        <p class="description"><?php esc_html_e( 'Full server path or URL to price.xml. Example:', WPI_TEXT_DOMAIN ); ?> https://alfaparfum.com/price.xml</p></td>
+                        <p class="description"><?php esc_html_e( 'Full server path or URL to price.xml. Examples:', WPI_TEXT_DOMAIN ); ?> <code>/var/www/price.xml</code> <?php esc_html_e( 'or', WPI_TEXT_DOMAIN ); ?> <code>https://example.com/price.xml</code></p></td>
                     </tr>
                     <tr>
                         <th scope="row"><label for="wpi_upload_file"><?php esc_html_e( 'Or upload file', WPI_TEXT_DOMAIN ); ?></label></th>
