@@ -153,6 +153,9 @@ msgstr "Лог імпорту"
 msgid "Log file"
 msgstr "Файл логів"
 
+msgid "Open log"
+msgstr "Відкрити лог"
+
 msgid "Clear log"
 msgstr "Очистити лог"
 
@@ -161,3 +164,140 @@ msgstr "Лог порожній"
 
 msgid "No log file yet. Run an import to generate logs."
 msgstr "Файл логів ще не створено. Запустіть імпорт для генерації логів."
+
+# New UI and mapping
+msgid "Custom mapping requires SKU field. Please map SKU before import."
+msgstr "Для користувацького зіставлення обов'язково вкажіть поле SKU перед імпортом."
+
+msgid "Path to source file"
+msgstr "Шлях до файлу-джерела"
+
+msgid "Full server path or URL to source file (XML/CSV/XLSX/XLS). Examples:"
+msgstr "Повний шлях на сервері або URL до файлу-джерела (XML/CSV/XLSX/XLS). Приклади:"
+
+msgid "or"
+msgstr "або"
+
+msgid "Source profile"
+msgstr "Профіль джерела"
+
+msgid "Rozetka XML (default mapping)"
+msgstr "Rozetka XML (зіставлення за замовчуванням)"
+
+msgid "Custom file (manual mapping)"
+msgstr "Користувацький файл (ручне зіставлення)"
+
+msgid "Choose custom mode to map your own file columns to WooCommerce fields."
+msgstr "Оберіть користувацький режим, щоб зіставити власні колонки файлу з полями WooCommerce."
+
+msgid "Detected file format: %s"
+msgstr "Визначено формат файлу: %s"
+
+msgid "Field mapping"
+msgstr "Зіставлення полів"
+
+msgid "SKU (required)"
+msgstr "SKU (обов'язково)"
+
+msgid "Price"
+msgstr "Ціна"
+
+msgid "Regular price"
+msgstr "Звичайна ціна"
+
+msgid "Stock quantity"
+msgstr "Кількість на складі"
+
+msgid "Product name"
+msgstr "Назва товару"
+
+msgid "Description"
+msgstr "Опис"
+
+msgid "Availability"
+msgstr "Наявність"
+
+msgid "Not mapped"
+msgstr "Не зіставлено"
+
+msgid "Save a valid file path first to load source fields for mapping."
+msgstr "Спочатку збережіть коректний шлях до файлу, щоб завантажити поля джерела для зіставлення."
+
+msgid "Update fields"
+msgstr "Оновлювати поля"
+
+msgid "Name"
+msgstr "Назва"
+
+msgid "Missing products"
+msgstr "Відсутні товари"
+
+msgid "Create simple product if SKU does not exist"
+msgstr "Створювати простий товар, якщо SKU не існує"
+
+msgid "Mark products as out of stock if SKU is missing in source file"
+msgstr "Позначати товари як \"немає в наявності\", якщо SKU відсутній у файлі-джерелі"
+
+msgid "If disabled, products missing in source file are skipped."
+msgstr "Якщо вимкнено, товари, відсутні у файлі-джерелі, будуть пропущені."
+
+msgid "AlfaParfum Auto (price-roznica.csv preset)"
+msgstr "AlfaParfum Auto (пресет price-roznica.csv)"
+
+msgid "Auto mode file: %s"
+msgstr "Файл авто-режиму: %s"
+
+msgid "Preset mapping and update options are applied automatically for AlfaParfum mode."
+msgstr "Для режиму AlfaParfum автоматично застосовуються попередньо налаштовані зіставлення та параметри оновлення."
+
+msgid "Preset mapping and update options are applied automatically for AlfaParfum mode. You can use any uploaded/source file."
+msgstr "Для режиму AlfaParfum автоматично застосовуються попередньо налаштовані зіставлення та параметри оновлення. Ви можете використовувати будь-який завантажений/вказаний файл."
+
+msgid "Total items in source file"
+msgstr "Загалом товарів у файлі-джерелі"
+
+# Importer and parser errors
+msgid "Field mapping requires SKU source field."
+msgstr "Зіставлення полів потребує вказання вихідного поля SKU."
+
+msgid "XLS binary format is not supported yet. Please use CSV or XLSX."
+msgstr "Бінарний формат XLS поки не підтримується. Використовуйте CSV або XLSX."
+
+msgid "Unsupported file format"
+msgstr "Непідтримуваний формат файлу"
+
+msgid "ZipArchive is required to read XLSX files."
+msgstr "Для читання файлів XLSX потрібне розширення ZipArchive."
+
+msgid "Cannot create temporary file for XLSX parsing."
+msgstr "Не вдалося створити тимчасовий файл для розбору XLSX."
+
+msgid "Failed to open XLSX file."
+msgstr "Не вдалося відкрити файл XLSX."
+
+msgid "XLSX worksheet is missing."
+msgstr "У XLSX відсутній аркуш даних."
+
+msgid "Cannot parse XLSX worksheet."
+msgstr "Не вдалося розібрати аркуш XLSX."
+
+msgid "WooCommerce product API is unavailable."
+msgstr "API товарів WooCommerce недоступний."
+
+msgid "Failed to initialize product object."
+msgstr "Не вдалося ініціалізувати об'єкт товару."
+
+msgid "Cannot create product without SKU."
+msgstr "Неможливо створити товар без SKU."
+
+msgid "Imported product %s"
+msgstr "Імпортований товар %s"
+
+msgid "Failed to create product."
+msgstr "Не вдалося створити товар."
+
+msgid "No rows with non-empty SKU found. Check SKU mapping and save settings."
+msgstr "Не знайдено рядків з непорожнім SKU. Перевірте зіставлення SKU та збережіть налаштування."
+
+msgid "All update fields are disabled. Enable at least one field in settings."
+msgstr "Усі поля оновлення вимкнені. Увімкніть хоча б одне поле в налаштуваннях."

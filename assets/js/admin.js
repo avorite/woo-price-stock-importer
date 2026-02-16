@@ -19,7 +19,7 @@
         // Reset stats
         updateProgress({ processed: 0, total: 0, updated: 0, not_found: 0, errors: 0 });
 
-        // Start import (parse XML, prepare items)
+        // Start import (parse source file, prepare items)
         $.post(wpiAdmin.ajaxUrl, {
             action: 'wpi_start_import',
             _wpnonce: wpiAdmin.nonce
@@ -61,6 +61,7 @@
 
                 if (d.completed) {
                     addLog('Import completed!', 'success');
+                    updateStatsTable(d.stats || null);
                     resetUI();
                 } else if (!isPaused) {
                     // Process next batch with small delay
@@ -90,6 +91,28 @@
         $('#wpi-stat-updated').text(data.updated);
         $('#wpi-stat-notfound').text(data.not_found);
         $('#wpi-stat-errors').text(data.errors);
+    }
+
+    function updateStatsTable(stats) {
+        if (!stats) return;
+
+        var runDate = new Date();
+        var y = runDate.getFullYear();
+        var m = String(runDate.getMonth() + 1).padStart(2, '0');
+        var d = String(runDate.getDate()).padStart(2, '0');
+        var hh = String(runDate.getHours()).padStart(2, '0');
+        var mm = String(runDate.getMinutes()).padStart(2, '0');
+        var ss = String(runDate.getSeconds()).padStart(2, '0');
+
+        $('#wpi-last-run').text(y + '-' + m + '-' + d + ' ' + hh + ':' + mm + ':' + ss);
+        $('#wpi-last-total').text(stats.total_items !== undefined ? stats.total_items : '—');
+        $('#wpi-last-updated').text(stats.updated !== undefined ? stats.updated : '—');
+        $('#wpi-last-not-found').text(stats.not_found !== undefined ? stats.not_found : '—');
+        $('#wpi-last-errors').text(stats.errors !== undefined ? stats.errors : '—');
+        $('#wpi-last-duration').text(stats.duration !== undefined ? (stats.duration + 's') : '—');
+        var dryRunLabel = (wpiAdmin.i18n && wpiAdmin.i18n.dryRun) ? wpiAdmin.i18n.dryRun : 'Dry run';
+        var liveLabel = (wpiAdmin.i18n && wpiAdmin.i18n.live) ? wpiAdmin.i18n.live : 'Live';
+        $('#wpi-last-mode').text(stats.dry_run ? dryRunLabel : liveLabel);
     }
 
     function pauseImport() {
